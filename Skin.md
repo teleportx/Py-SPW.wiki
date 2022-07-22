@@ -23,3 +23,14 @@
 * str - Returns str with a link to the image
 * bytes - Returns bytes with a image
 
+***
+
+# Class Cape
+### methods
+* get_url - Returns str with a link to the image
+* get_image - Returns bytes with a image
+
+### type conversions
+* str - Returns str with a link to the image
+* bytes - Returns bytes with a image
+
