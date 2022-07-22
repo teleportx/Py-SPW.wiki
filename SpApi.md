@@ -4,7 +4,9 @@
 * card_token: str - String of card token
 
 ## methods
-### get_user - Return class [User](https://github.com/teleport2/Py-SPW/wiki/User#class-user)
+### get_user
+**Return class [User](https://github.com/teleport2/Py-SPW/wiki/User#class-user)**
+
 _Getting User_
 
 Parameters:
@@ -13,7 +15,9 @@ Parameters:
 
 ***
 
-### get_users - Returns list of classes [User](https://github.com/teleport2/Py-SPW/wiki/User#class-user)
+### get_users
+**Returns list of classes [User](https://github.com/teleport2/Py-SPW/wiki/User#class-user)**
+
 _Getting Users_
 
 Parameters:
@@ -23,7 +27,9 @@ Parameters:
 
 ***
 
-### check_access - Returns bool value of user's access to the server
+### check_access
+**Returns bool value of user's access to the server**
+
 _Getting the status of a penetration_
 
 Parameters:
@@ -31,7 +37,9 @@ Parameters:
 
 ***
 
-### check_accesses - Returns List[bool] values of users's accesses to the server
+### check_accesses
+**Returns List[bool] values of users's accesses to the server**
+
 _Getting status of penetrations_
 
 Parameters:
@@ -39,7 +47,9 @@ Parameters:
 
 ***
 
-### check_webhook - Returns bool of webhook validation status
+### check_webhook
+**Returns bool of webhook validation status**
+
 _Validates the webhook_
 
 Parameters:
@@ -48,7 +58,9 @@ Parameters:
 
 ***
 
-### create_payment - Returns str with url to payment page
+### create_payment
+**Returns str with url to payment page**
+
 _Creating a payment link_
 
 Parameters:
@@ -56,7 +68,9 @@ Parameters:
 
 ***
 
-### create_payments - Returns list of str with urls to payment pages
+### create_payments
+**Returns list of str with urls to payment pages**
+
 _Creating payment links_
 
 Parameters:
@@ -65,7 +79,9 @@ Parameters:
 
 ***
 
-### send_transaction - Returns None
+### send_transaction
+**Returns None**
+
 _Sending transaction_
 
 Parameters:
@@ -73,7 +89,9 @@ Parameters:
 
 ***
 
-### send_transactions - Returns None
+### send_transactions
+**Returns None**
+
 _Sending transactions_
 
 Parameters:
@@ -82,5 +100,7 @@ Parameters:
 
 ***
 
-### get_balance - Returns int with card balance
+### get_balance
+**Returns int with card balance**
+
 _Getting a balance_
