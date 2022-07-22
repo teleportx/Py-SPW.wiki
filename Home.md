@@ -4,6 +4,10 @@
 `import pyspw`
 
 ### Классы
+* [User](https://github.com/teleport2/Py-SPW/wiki/User#class-user)
+* [Skin](https://github.com/teleport2/Py-SPW/wiki/Skin)
+  * [Class Skin](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skin)
+  * [Class SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart)
 
 
 ###  Оглавление:
