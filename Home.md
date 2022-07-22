@@ -10,7 +10,7 @@
   * [Class Skin](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skin)
   * [Class SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart)
 * [Parameters](https://github.com/teleport2/Py-SPW/wiki/Parameters)
-  * [PaymentParams](https://github.com/teleport2/Py-SPW/wiki/Parameters#class-paymentparams)
+  * [PaymentParameters](https://github.com/teleport2/Py-SPW/wiki/Parameters#class-paymentparams)
   * [TransactionParameters](https://github.com/teleport2/Py-SPW/wiki/Parameters#class-transactionparameters)
 
 
