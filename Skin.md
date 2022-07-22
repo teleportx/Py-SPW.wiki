@@ -1,12 +1,12 @@
 # Class Skin
 ### methods
-* get_face - Returns class SkinPart. [Examples](https://visage.surgeplay.com/index.htm)
-* get_front - Returns class SkinPart. [Examples](https://visage.surgeplay.com/index.htm)
-* get_front_full - Returns class SkinPart. [Examples](https://visage.surgeplay.com/index.htm)
-* get_head - Returns class SkinPart. [Examples](https://visage.surgeplay.com/index.htm)
-* get_bust - Returns class SkinPart. [Examples](https://visage.surgeplay.com/index.htm)
-* get_full - Returns class SkinPart. [Examples](https://visage.surgeplay.com/index.htm)
-* get_skin - Returns class SkinPart. [Examples](https://visage.surgeplay.com/index.htm)
+* get_face - Returns class [SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart). [Examples](https://visage.surgeplay.com/index.htm)
+* get_front - Returns class [SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart). [Examples](https://visage.surgeplay.com/index.htm)
+* get_front_full - Returns class [SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart). [Examples](https://visage.surgeplay.com/index.htm)
+* get_head - Returns class [SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart). [Examples](https://visage.surgeplay.com/index.htm)
+* get_bust - Returns class [SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart). [Examples](https://visage.surgeplay.com/index.htm)
+* get_full - Returns class [SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart). [Examples](https://visage.surgeplay.com/index.htm)
+* get_skin - Returns class [SkinPart](https://github.com/teleport2/Py-SPW/wiki/Skin#class-skinpart). [Examples](https://visage.surgeplay.com/index.htm)
 * get_cape - Returns class Cape. [Example](http://textures.minecraft.net/texture/2340c0e03dd24a11b15a8b33c2a7e9e32abb2051b2481d0ba7defd635ca7a933)
 
 ### type conversions
